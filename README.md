@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>One question. Your data. Nothing more.</b><br>
-  Five mobile apps built from the same template – no login, no server, your data stays in the phone. In English and Swedish.
+  Six mobile apps built from the same template – no login, no server, your data stays in the phone. In English and Swedish.
 </p>
 
 <p align="center">
@@ -160,7 +160,7 @@ The lock is **AES-256**, the same kind banks use, and every guess is slowed down
 
 ---
 
-## 🧱 One template, four apps
+## 🧱 One template, six apps
 
 1. A new app starts from a shared template – backup, theme, tests, help and language support are there from day one.
 2. **Spec first:** idea, goals and what is deliberately not built.
