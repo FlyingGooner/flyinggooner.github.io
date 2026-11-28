@@ -4,6 +4,7 @@
   <img src="icons/football.png" width="64" alt="Football, not soccer">
   <img src="icons/shopping-buddy.png" width="64" alt="Shopping buddy">
   <img src="icons/stress-control.png" width="64" alt="Task buddy">
+  <img src="icons/power-buddy.png" width="64" alt="Power buddy">
 </p>
 
 <h1 align="center">Small apps, big needs</h1>
@@ -29,6 +30,7 @@
 | <img src="icons/football.png" width="40" alt=""> | **[Football, not soccer](https://flyinggooner.github.io/Football-not-soccer/)** | What does the table look like, what is played next, how did my team do? |
 | <img src="icons/shopping-buddy.png" width="40" alt=""> | **[Shopping buddy](https://flyinggooner.github.io/Shopping-buddy/)** | What do I need from Coop on Saturday – and the jeans from Lager 157 – in the order I walk? |
 | <img src="icons/stress-control.png" width="40" alt=""> | **[Task buddy](https://flyinggooner.github.io/Stress-control/)** | What is spinning in my head – and what is the next step, so I can let it go? |
+| <img src="icons/power-buddy.png" width="40" alt=""> | **[Power buddy](https://flyinggooner.github.io/Power-buddy/)** | When should I start the dishwasher tonight – and how has the electricity price been in my zone? |
 
 > **Install:** open the app in Chrome (Android) or Safari (iPhone) and choose *Install app* / *Add to Home Screen*. It then works offline. The first time, you choose English or Swedish.
 
@@ -67,6 +69,7 @@ Each app has a list of *non-goals* – things deliberately not built, however te
 | Football, not soccer | News, squads, statistics, push notifications |
 | Shopping buddy | Brand database, barcodes, store offers, prices |
 | Task buddy | Sync, attachments, reminders via a server |
+| Power buddy | Smart-home control, consumption tracking, price forecasts |
 | **All** | **Account, server, ads, tracking** |
 
 ### 🧘 An app should remove stress, not create it
