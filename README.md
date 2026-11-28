@@ -2,6 +2,7 @@
   <img src="icons/simple-nutrition.png" width="64" alt="Fitness buddy">
   <img src="icons/budget-buddy.png" width="64" alt="Budget buddy">
   <img src="icons/football.png" width="64" alt="Football, not soccer">
+  <img src="icons/shopping-buddy.png" width="64" alt="Shopping buddy">
   <img src="icons/stress-control.png" width="64" alt="Task buddy">
 </p>
 
@@ -9,7 +10,7 @@
 
 <p align="center">
   <b>One question. Your data. Nothing more.</b><br>
-  Four mobile apps built from the same template – no login, no server, your data stays in the phone. In English and Swedish.
+  Five mobile apps built from the same template – no login, no server, your data stays in the phone. In English and Swedish.
 </p>
 
 <p align="center">
@@ -26,6 +27,7 @@
 | <img src="icons/simple-nutrition.png" width="40" alt=""> | **[Fitness buddy](https://flyinggooner.github.io/simple-nutrition/)** | What have I eaten today – and how is my weight doing over time? |
 | <img src="icons/budget-buddy.png" width="40" alt=""> | **[Budget buddy](https://flyinggooner.github.io/budget-buddy/)** | Does the month add up – and where does it get tight ahead? |
 | <img src="icons/football.png" width="40" alt=""> | **[Football, not soccer](https://flyinggooner.github.io/Football-not-soccer/)** | What does the table look like, what is played next, how did my team do? |
+| <img src="icons/shopping-buddy.png" width="40" alt=""> | **[Shopping buddy](https://flyinggooner.github.io/Shopping-buddy/)** | What do I need from Coop on Saturday – and the jeans from Lager 157 – in the order I walk? |
 | <img src="icons/stress-control.png" width="40" alt=""> | **[Task buddy](https://flyinggooner.github.io/Stress-control/)** | What is spinning in my head – and what is the next step, so I can let it go? |
 
 > **Install:** open the app in Chrome (Android) or Safari (iPhone) and choose *Install app* / *Add to Home Screen*. It then works offline. The first time, you choose English or Swedish.
@@ -63,6 +65,7 @@ Each app has a list of *non-goals* – things deliberately not built, however te
 | Fitness buddy | Brands, ready meals, micronutrients |
 | Budget buddy | Bank connection, receipts for every purchase, tax calculation |
 | Football, not soccer | News, squads, statistics, push notifications |
+| Shopping buddy | Brand database, barcodes, store offers, prices |
 | Task buddy | Sync, attachments, reminders via a server |
 | **All** | **Account, server, ads, tracking** |
 

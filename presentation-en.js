@@ -3,6 +3,10 @@
 I18N.setKey("docs.lang", "sv");
 I18N.add({
  "Vanliga att göra- och anteckningsappar": "Typical to-do and note apps",
+ "Vanliga inköpslistor": "Typical shopping lists",
+ "Konto, erbjudanden och kundklubbar – och en enda lång lista där jeansen hamnar mellan mjölken och brödet.": "Account, offers and loyalty clubs – and one long list where the jeans end up between the milk and the bread.",
+ "En lista per butik eller tillfälle, i den ordning du går – och förslag på det du brukar köpa.": "One list per shop or occasion, in the order you walk – and suggestions for what you usually buy.",
+ "Inköpslistor per butik": "Shopping lists per shop",
  "Konto och moln, och långa listor där allt ser lika viktigt ut. Vem du pratat med och vad som hänt hamnar någon annanstans.": "Account and cloud, and long lists where everything looks equally important. Who you talked to and what happened ends up somewhere else.",
  "Välj en app och kom igång": "Pick an app and get started",
  "Öppna": "Open",
@@ -472,7 +476,7 @@ I18N.add({
  "flyinggooner · Appar": "flyinggooner · Apps",
  "Små appar,": "Small apps,",
  "hög nivå": "high standard",
- "Fyra appar för mobilen, byggda från samma mall. Bläddra för att se dem – och vad mallen betyder för dig.": "Four apps for mobile, built from the same template. Browse to see them – and what the template means for you.",
+ "Fem appar för mobilen, byggda från samma mall. Bläddra för att se dem – och vad mallen betyder för dig.": "Five apps for mobile, built from the same template. Browse to see them – and what the template means for you.",
  "Grunder och filosofi – hela presentationen": "Basics and philosophy – the whole presentation",
  "Apparna": "The apps",
  "Byggda på samma grund": "Built on the same foundation",
