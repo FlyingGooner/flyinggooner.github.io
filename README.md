@@ -5,6 +5,7 @@
   <img src="icons/shopping-buddy.png" width="64" alt="Shopping buddy">
   <img src="icons/stress-control.png" width="64" alt="Task buddy">
   <img src="icons/power-buddy.png" width="64" alt="Power buddy">
+  <img src="icons/airline-buddy.png" width="64" alt="Airline buddy">
 </p>
 
 <h1 align="center">Small apps, big needs</h1>
@@ -31,6 +32,7 @@
 | <img src="icons/shopping-buddy.png" width="40" alt=""> | **[Shopping buddy](https://flyinggooner.github.io/Shopping-buddy/)** | What do I need from Coop on Saturday – and the jeans from Lager 157 – in the order I walk? |
 | <img src="icons/stress-control.png" width="40" alt=""> | **[Task buddy](https://flyinggooner.github.io/Stress-control/)** | What is spinning in my head – and what is the next step, so I can let it go? |
 | <img src="icons/power-buddy.png" width="40" alt=""> | **[Power buddy](https://flyinggooner.github.io/Power-buddy/)** | When should I start the dishwasher tonight – and how has the electricity price been in my zone? |
+| <img src="icons/airline-buddy.png" width="40" alt=""> | **[Airline buddy](https://flyinggooner.github.io/Airline-simulator/)** | A game: can my airline beat the established carriers between 1960 and 2040? |
 
 > **Install:** open the app in Chrome (Android) or Safari (iPhone) and choose *Install app* / *Add to Home Screen*. It then works offline. The first time, you choose English or Swedish.
 
@@ -70,6 +72,7 @@ Each app has a list of *non-goals* – things deliberately not built, however te
 | Shopping buddy | Brand database, barcodes, store offers, prices |
 | Task buddy | Sync, attachments, reminders via a server |
 | Power buddy | Smart-home control, consumption tracking, price forecasts |
+| Airline buddy | Real airlines and aircraft, online play, real-world data |
 | **All** | **Account, server, ads, tracking** |
 
 ### 🧘 An app should remove stress, not create it

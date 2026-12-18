@@ -829,5 +829,6 @@ I18N.add({
  "Sex små mobilappar: ingen inloggning, din data stannar i telefonen, låst backup.": "Six small mobile apps: no login, your data stays in the phone, locked backup.",
  "Sex appar – samma känsla": "Six apps – one feel",
  "Inköpslistor per butik": "Shopping lists per store",
- "Elpriset och när det är billigt": "The electricity price and when it is cheap"
+ "Elpriset och när det är billigt": "The electricity price and when it is cheap",
+ "Spel: bygg ett flygbolag 1960–2040": "Game: build an airline 1960–2040"
 });
